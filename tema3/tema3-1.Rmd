@@ -714,7 +714,7 @@ El acceso a disco (especialmente HDD) es muy lento. Las soluciones eficientes de
 
 ---
 
-## Procesar por bloques (chunking)
+## Procesar por bloques
 
 * La estrategia fundamental para manejar archivos grandes es procesarlos por partes (bloques o chunks).
 

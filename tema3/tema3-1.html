@@ -186,24 +186,24 @@ red_wine_data %&gt;% head(5)
 ```
 
 ```
-##   fixed.acidity volatile.acidity citric.acid residual.sugar chlorides
-## 1           7.4             0.70        0.00            1.9     0.076
-## 2           7.8             0.88        0.00            2.6     0.098
-## 3           7.8             0.76        0.04            2.3     0.092
-## 4          11.2             0.28        0.56            1.9     0.075
-## 5           7.4             0.70        0.00            1.9     0.076
-##   free.sulfur.dioxide total.sulfur.dioxide density   pH sulphates alcohol
-## 1                  11                   34  0.9978 3.51      0.56     9.4
-## 2                  25                   67  0.9968 3.20      0.68     9.8
-## 3                  15                   54  0.9970 3.26      0.65     9.8
-## 4                  17                   60  0.9980 3.16      0.58     9.8
-## 5                  11                   34  0.9978 3.51      0.56     9.4
-##   quality
-## 1       5
-## 2       5
-## 3       5
-## 4       6
-## 5       5
+##   fixed.acidity volatile.acidity citric.acid residual.sugar
+## 1           7.4             0.70        0.00            1.9
+## 2           7.8             0.88        0.00            2.6
+## 3           7.8             0.76        0.04            2.3
+## 4          11.2             0.28        0.56            1.9
+## 5           7.4             0.70        0.00            1.9
+##   chlorides free.sulfur.dioxide total.sulfur.dioxide
+## 1     0.076                  11                   34
+## 2     0.098                  25                   67
+## 3     0.092                  15                   54
+## 4     0.075                  17                   60
+## 5     0.076                  11                   34
+##   density   pH sulphates alcohol quality
+## 1  0.9978 3.51      0.56     9.4       5
+## 2  0.9968 3.20      0.68     9.8       5
+## 3  0.9970 3.26      0.65     9.8       5
+## 4  0.9980 3.16      0.58     9.8       6
+## 5  0.9978 3.51      0.56     9.4       5
 ```
 
 ---
@@ -234,24 +234,24 @@ red_wine_data %&gt;% head(5)
 ```
 
 ```
-##   fixed.acidity volatile.acidity citric.acid residual.sugar chlorides
-## 1           7.4             0.70        0.00            1.9     0.076
-## 2           7.8             0.88        0.00            2.6     0.098
-## 3           7.8             0.76        0.04            2.3     0.092
-## 4          11.2             0.28        0.56            1.9     0.075
-## 5           7.4             0.70        0.00            1.9     0.076
-##   free.sulfur.dioxide total.sulfur.dioxide density   pH sulphates alcohol
-## 1                  11                   34  0.9978 3.51      0.56     9.4
-## 2                  25                   67  0.9968 3.20      0.68     9.8
-## 3                  15                   54  0.9970 3.26      0.65     9.8
-## 4                  17                   60  0.9980 3.16      0.58     9.8
-## 5                  11                   34  0.9978 3.51      0.56     9.4
-##   quality
-## 1       5
-## 2       5
-## 3       5
-## 4       6
-## 5       5
+##   fixed.acidity volatile.acidity citric.acid residual.sugar
+## 1           7.4             0.70        0.00            1.9
+## 2           7.8             0.88        0.00            2.6
+## 3           7.8             0.76        0.04            2.3
+## 4          11.2             0.28        0.56            1.9
+## 5           7.4             0.70        0.00            1.9
+##   chlorides free.sulfur.dioxide total.sulfur.dioxide
+## 1     0.076                  11                   34
+## 2     0.098                  25                   67
+## 3     0.092                  15                   54
+## 4     0.075                  17                   60
+## 5     0.076                  11                   34
+##   density   pH sulphates alcohol quality
+## 1  0.9978 3.51      0.56     9.4       5
+## 2  0.9968 3.20      0.68     9.8       5
+## 3  0.9970 3.26      0.65     9.8       5
+## 4  0.9980 3.16      0.58     9.8       6
+## 5  0.9978 3.51      0.56     9.4       5
 ```
 ] 
 
@@ -305,22 +305,23 @@ red_wine_data
 
 ```
 ## # A tibble: 1,599 × 12
-##    `fixed acidity` `volatile acidity` `citric acid` `residual sugar` chlorides
-##              &lt;dbl&gt; &lt;chr&gt;              &lt;chr&gt;                    &lt;dbl&gt; &lt;chr&gt;    
-##  1              74 0.7                0                           19 0.076    
-##  2              78 0.88               0                           26 0.098    
-##  3              78 0.76               0.04                        23 0.092    
-##  4             112 0.28               0.56                        19 0.075    
-##  5              74 0.7                0                           19 0.076    
-##  6              74 0.66               0                           18 0.075    
-##  7              79 0.6                0.06                        16 0.069    
-##  8              73 0.65               0                           12 0.065    
-##  9              78 0.58               0.02                         2 0.073    
-## 10              75 0.5                0.36                        61 0.071    
+##    `fixed acidity` `volatile acidity` `citric acid`
+##              &lt;dbl&gt; &lt;chr&gt;              &lt;chr&gt;        
+##  1              74 0.7                0            
+##  2              78 0.88               0            
+##  3              78 0.76               0.04         
+##  4             112 0.28               0.56         
+##  5              74 0.7                0            
+##  6              74 0.66               0            
+##  7              79 0.6                0.06         
+##  8              73 0.65               0            
+##  9              78 0.58               0.02         
+## 10              75 0.5                0.36         
 ## # ℹ 1,589 more rows
-## # ℹ 7 more variables: `free sulfur dioxide` &lt;dbl&gt;,
-## #   `total sulfur dioxide` &lt;dbl&gt;, density &lt;chr&gt;, pH &lt;dbl&gt;, sulphates &lt;chr&gt;,
-## #   alcohol &lt;dbl&gt;, quality &lt;dbl&gt;
+## # ℹ 9 more variables: `residual sugar` &lt;dbl&gt;,
+## #   chlorides &lt;chr&gt;, `free sulfur dioxide` &lt;dbl&gt;,
+## #   `total sulfur dioxide` &lt;dbl&gt;, density &lt;chr&gt;, pH &lt;dbl&gt;,
+## #   sulphates &lt;chr&gt;, alcohol &lt;dbl&gt;, quality &lt;dbl&gt;
 ```
 ---
 ## Lectura de datos
@@ -503,15 +504,17 @@ df %&gt;% head(5)
 
 ```
 ## # A tibble: 5 × 13
-##   ...1  fixed.acidity volatile.acidity citric.acid residual.sugar chlorides
-##   &lt;chr&gt;         &lt;dbl&gt;            &lt;dbl&gt;       &lt;dbl&gt;          &lt;dbl&gt;     &lt;dbl&gt;
-## 1 1               7.4             0.7         0               1.9     0.076
-## 2 2               7.8             0.88        0               2.6     0.098
-## 3 3               7.8             0.76        0.04            2.3     0.092
-## 4 4              11.2             0.28        0.56            1.9     0.075
-## 5 5               7.4             0.7         0               1.9     0.076
-## # ℹ 7 more variables: free.sulfur.dioxide &lt;dbl&gt;, total.sulfur.dioxide &lt;dbl&gt;,
-## #   density &lt;dbl&gt;, pH &lt;dbl&gt;, sulphates &lt;dbl&gt;, alcohol &lt;dbl&gt;, quality &lt;dbl&gt;
+##   ...1  fixed.acidity volatile.acidity citric.acid
+##   &lt;chr&gt;         &lt;dbl&gt;            &lt;dbl&gt;       &lt;dbl&gt;
+## 1 1               7.4             0.7         0   
+## 2 2               7.8             0.88        0   
+## 3 3               7.8             0.76        0.04
+## 4 4              11.2             0.28        0.56
+## 5 5               7.4             0.7         0   
+## # ℹ 9 more variables: residual.sugar &lt;dbl&gt;,
+## #   chlorides &lt;dbl&gt;, free.sulfur.dioxide &lt;dbl&gt;,
+## #   total.sulfur.dioxide &lt;dbl&gt;, density &lt;dbl&gt;, pH &lt;dbl&gt;,
+## #   sulphates &lt;dbl&gt;, alcohol &lt;dbl&gt;, quality &lt;dbl&gt;
 ```
 
 
@@ -2093,7 +2096,7 @@ El acceso a disco (especialmente HDD) es muy lento. Las soluciones eficientes de
 
 ---
 
-## Procesar por bloques (chunking)
+## Procesar por bloques
 
 * La estrategia fundamental para manejar archivos grandes es procesarlos por partes (bloques o chunks).
 
