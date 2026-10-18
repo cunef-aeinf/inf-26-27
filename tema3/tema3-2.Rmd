@@ -212,9 +212,11 @@ Usa `pivot_longer()` para ordenar el dataset `table4b`
 
 * Cada una ocupa dos filas
 
+.midi[
 ```{r}
 table2
 ```
+]
 ---
 # `pivot_wider()`
 
@@ -433,13 +435,16 @@ flights_key %>%
 
 Si `cliente_id` **se repite** en la tabla `clientes`:
 
+.pull-left[
 | cliente_id (**PK?**) | nombre  |
 |----------------------|---------|
 | 1                    | Ana     |
 | 1                    | Alicia  |
 | 2                    | Luis    |
 | 3                    | Marta   |
+]
 
+.pull-right[
 Recuerda, la tabla pedidos era
 
 | pedido_id | cliente_id (**FK**) | producto |
@@ -447,6 +452,7 @@ Recuerda, la tabla pedidos era
 | 1001      | 1                   | Libro    |
 | 1002      | 2                   | Lápiz    |
 | 1003      | 1                   | Cuaderno |
+]
 
 ---
 
@@ -657,6 +663,7 @@ knitr::include_graphics("img/join-one-to-many.png")
 
 Caso típico!
 
+.midi[
 ```{r}
 x <- tribble(
   ~key, ~val_x,
@@ -672,6 +679,7 @@ y <- tribble(
 )
 left_join(x, y, by = "key")
 ```
+]
 
 ---
 # Llaves duplicadas - Caso 1

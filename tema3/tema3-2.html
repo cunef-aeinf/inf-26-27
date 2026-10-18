@@ -301,6 +301,7 @@ Usa `pivot_longer()` para ordenar el dataset `table4b`
 
 * Cada una ocupa dos filas
 
+.midi[
 
 ``` r
 table2
@@ -323,6 +324,7 @@ table2
 ## 11 China        2000 cases          213766
 ## 12 China        2000 population 1280428583
 ```
+]
 ---
 # `pivot_wider()`
 
@@ -653,13 +655,16 @@ flights_key %&gt;%
 
 Si `cliente_id` **se repite** en la tabla `clientes`:
 
+.pull-left[
 | cliente_id (**PK?**) | nombre  |
 |----------------------|---------|
 | 1                    | Ana     |
 | 1                    | Alicia  |
 | 2                    | Luis    |
 | 3                    | Marta   |
+]
 
+.pull-right[
 Recuerda, la tabla pedidos era
 
 | pedido_id | cliente_id (**FK**) | producto |
@@ -667,6 +672,7 @@ Recuerda, la tabla pedidos era
 | 1001      | 1                   | Libro    |
 | 1002      | 2                   | Lápiz    |
 | 1003      | 1                   | Cuaderno |
+]
 
 ---
 
@@ -918,6 +924,7 @@ x %&gt;%
 
 Caso típico!
 
+.midi[
 
 ``` r
 x &lt;- tribble(
@@ -944,6 +951,7 @@ left_join(x, y, by = "key")
 ## 3     2 x3    y2   
 ## 4     1 x4    y1
 ```
+]
 
 ---
 # Llaves duplicadas - Caso 1
