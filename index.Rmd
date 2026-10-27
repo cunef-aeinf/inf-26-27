@@ -61,11 +61,11 @@ Bienvenido al sitio web de la asignatura de **Análisis y Explotación de la Inf
     - [Diapositivas](./tema3/tema3-2.html)
 
 
-<!-- PENDIENTE DE PUBLICAR: descomentar cada tema a medida que avance el curso.
-
   - 3.3: Strings, Factores y Fechas
     - [Diapositivas](./tema3/tema3-3.html)
 
+
+<!-- PENDIENTE DE PUBLICAR: descomentar cada tema a medida que avance el curso.
 
 ### Tema 4 : Modelización
   - [Diapositivas](./tema4/tema4.html)
@@ -100,11 +100,11 @@ Bienvenido al sitio web de la asignatura de **Análisis y Explotación de la Inf
   - [Ejercicios](./labs/lab3-2.html)
 
 
-<!-- PENDIENTE DE PUBLICAR: descomentar cada laboratorio a medida que avance el curso.
-
 ### Lab 3.3 - Strings, Factores y Fechas
   - [Ejercicios](./labs/lab3-3.html)
 
+
+<!-- PENDIENTE DE PUBLICAR: descomentar cada laboratorio a medida que avance el curso.
 
 ### Lab 4 - Modelos
   - [Ejercicios](./labs/lab4.html)
