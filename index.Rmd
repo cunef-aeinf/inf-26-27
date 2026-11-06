@@ -65,11 +65,11 @@ Bienvenido al sitio web de la asignatura de **Análisis y Explotación de la Inf
     - [Diapositivas](./tema3/tema3-3.html)
 
 
-<!-- PENDIENTE DE PUBLICAR: descomentar cada tema a medida que avance el curso.
-
 ### Tema 4 : Modelización
   - [Diapositivas](./tema4/tema4.html)
 
+
+<!-- PENDIENTE DE PUBLICAR: descomentar cada tema a medida que avance el curso.
 
 ### Tema 5 : Comunicación de Resultados
   - [Diapositivas](./tema5/tema5.html)
@@ -104,10 +104,7 @@ Bienvenido al sitio web de la asignatura de **Análisis y Explotación de la Inf
   - [Ejercicios](./labs/lab3-3.html)
 
 
-<!-- PENDIENTE DE PUBLICAR: descomentar cada laboratorio a medida que avance el curso.
-
 ### Lab 4 - Modelos
   - [Ejercicios](./labs/lab4.html)
 
--->
 

@@ -20,7 +20,7 @@ output:
 
 ```{r packages_setup, echo=FALSE, message=FALSE, warning=FALSE}
 knitr::opts_chunk$set(echo = T, warning = F, message = F)
-knitr::opts_chunk$set(fig.width=8, fig.height=6, fig.retina=3) 
+knitr::opts_chunk$set(fig.width=8, fig.height=4.5, fig.retina=3) 
 ```
 
 class: center, middle, inverse, title-slide
@@ -97,7 +97,7 @@ Se observó que las participantes que desayunaban tenían un **índice de masa c
 
 [...]
 
-Los resultados se obtuvieron de una encuesta de NIH de 2379 mujeres en California, Ohio y Maryland.
+Los resultados se obtuvieron de una encuesta de los NIH a 2379 niñas de entre 9 y 19 años de California, Ohio y Maryland.
 
 [...]
 
@@ -110,9 +110,9 @@ Como parte de la encuesta, se preguntaba a las participantes una vez al año qu�
 
 Existen tres posibles explicaciones de esta asociación entre comer cereales y tener un índice de masa corporal más bajo:
 
-* Comer cereales es la causa de que las mujeres estén delgadas
+* Comer cereales es la causa de que las chicas estén delgadas
 
-* Que las mujeres estén delgadas es la causa de que coman cereales
+* Que las chicas estén delgadas es la causa de que coman cereales
 
 * Existe una tercera variable que es causa de estas dos, **variable de confusión**
 
@@ -149,7 +149,7 @@ Según el proceso de recolección de los datos, distinguimos estudios:
 
   * Se asignan diferentes tratamientos a distintos individuos 
 
-  * Establecer relaciones **causa-efecto**
+  * Sirven para establecer relaciones **causa-efecto**
 
 ---
 ## Estudios científicos
@@ -284,7 +284,7 @@ En este curso, no vamos a entrar en el estudio de estas asunciones, pero tened e
 ---
 ## Regresión lineal simple
 
-* Una vez observamos datos $(x_i, y_i) \in \mathcal{S}$, podemos ajustar el modelo para encontrar los valores de los parámetros que mejor se ajustan a los datos.
+* Una vez observamos datos $(x_i, y_i) \in S$, podemos ajustar el modelo para encontrar los valores de los parámetros que mejor se ajustan a los datos.
 
 * El modelo resultante se denomina **modelo ajustado**.
 
@@ -359,8 +359,8 @@ ggplot(mtcars, aes(wt, mpg)) +
 
 * Necesitamos determinar qué modelos son **más cercanos** a los datos
 
-* Una opción, usar el modelo que minimice suma de las distancias verticales de cada
-punto a la recta del modelo
+* Una opción: usar el modelo que minimice la suma de los cuadrados de las distancias
+verticales de cada punto a la recta del modelo
 
 ---
 ## Ajustando modelos
@@ -403,7 +403,7 @@ $$
 
 * Llamamos valor predicho a $\hat{y} = \hat{\beta}_0 + \hat{\beta}_1 x$.
 
-* $\hat{\beta}_0$ y $\hat{\beta}_1$ son aquellos valores que hacen que las distancias verticales vistas anteriormente sean mínimas
+* $\hat{\beta}_0$ y $\hat{\beta}_1$ son aquellos valores que minimizan la suma de los cuadrados de las distancias verticales vistas anteriormente
 
 \begin{equation}
 \arg \min_{\beta_0, \beta_1} \sum_{i=1}^n [y_i - (\beta_0 + \beta_1 x_i)]^2
@@ -480,7 +480,7 @@ grid
 ```{r}
 ggplot(mtcars, aes(wt)) +
   geom_point(aes(y = mpg)) + theme_minimal() +
-  geom_line(aes(y = pred), data = grid, colour = "red", size = 1)
+  geom_line(aes(y = pred), data = grid, colour = "red", linewidth = 1)
 ```
 
 
@@ -537,18 +537,18 @@ tidy(mod_reg)
 El modelo de regresión lineal es
 
 $$
-\widehat{ \text{mpg} } = \beta_0 + \beta_1 \text{wt}  
+\widehat{ \text{mpg} } = \hat{\beta}_0 + \hat{\beta}_1 \text{wt}  
 $$
 
 Aumentemos wt en una unidad
 
 \begin{eqnarray}
-&& \beta_0 + \beta_1 ( \text{wt} + 1) = \\
-&& \beta_0 + \beta_1 \text{wt} + \beta_1 = \\
-&& \widehat{ \text{mpg} } + \beta_1
+&& \hat{\beta}_0 + \hat{\beta}_1 ( \text{wt} + 1) = \\
+&& \hat{\beta}_0 + \hat{\beta}_1 \text{wt} + \hat{\beta}_1 = \\
+&& \widehat{ \text{mpg} } + \hat{\beta}_1
 \end{eqnarray}
 
-¿Cómo se interpreta $\beta_1$?
+¿Cómo se interpreta $\hat{\beta}_1$?
 
 ---
 ## Interpretación de la regresión lineal - Ordenada en el origen
@@ -556,21 +556,21 @@ Aumentemos wt en una unidad
 El modelo de regresión lineal es
 
 $$
-\widehat{ \text{mpg} } = \beta_0 + \beta_1 \text{wt}
+\widehat{ \text{mpg} } = \hat{\beta}_0 + \hat{\beta}_1 \text{wt}
 $$
 
 Sustituimos wt por cero
 
 \begin{eqnarray}
-\widehat{ \text{mpg} } = \beta_0 + \beta_1 \times 0 = \beta_0
+\widehat{ \text{mpg} } = \hat{\beta}_0 + \hat{\beta}_1 \times 0 = \hat{\beta}_0
 \end{eqnarray}
 
-¿Cómo se interpreta $\beta_0$?
+¿Cómo se interpreta $\hat{\beta}_0$?
 
 ---
 ## Interpretación de la Regresión Lineal
 
-Vamos a modelizar cómo afectan los años de experiencia en el salario de un profesor
+Vamos a modelizar la relación entre los años de experiencia y el salario de un profesor
 
 ```{r}
 library(openintro)
@@ -585,7 +585,7 @@ teacher <- teacher %>%
 ---
 ## Interpretación de la Regresión Lineal
 
-Vamos a modelizar cómo afectan los años de experiencia en el salario de un profesor
+Vamos a modelizar la relación entre los años de experiencia y el salario de un profesor
 
 ```{r}
 ggplot(teacher, aes(x=years, y=base)) + geom_point() + theme_minimal()
@@ -636,7 +636,7 @@ tidy(mod_base_degree)
 * R ha creado una **variable indicatriz**  degreeBA: si el grado es BA toma valor 1,
 si no, 0.
 
-* Si la variable tuviese tres niveles A, B y C, R crearía dos variables indicatrices, e.g. para A y B.
+* Si la variable tuviese tres niveles A, B y C, R crearía dos variables indicatrices, por defecto para B y C (el primer nivel, A, actúa como nivel base).
 
 * El nivel base es el nivel que toma la variable cuando todas las indicatrices son 0.
 
@@ -685,7 +685,7 @@ Predecimos la media para cada grupo!
 * El modelo lineal más sencillo para este caso, es la **regresión lineal múltiple**
 
 \begin{equation}
-y_i = \textbf{x}_i^\top\boldsymbol{\beta} + \epsilon = \beta_{0} + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon
+y_i = \textbf{x}_i^\top\boldsymbol{\beta} + \epsilon_i = \beta_{0} + \beta_1 x_{i1} + \beta_2 x_{i2} + \dots + \beta_p x_{ip} + \epsilon_i
 \end{equation}
 
 * Los efectos de diferentes covariables sobre el valor esperado de la variable dependiente son aditivos.
@@ -960,7 +960,7 @@ media, la mediana, la correlación, etc.) usando la muestra bootstrap.
 3. Repetir los pasos (1) y (2) muchas veces para crear una .vocab[distribución bootstrap] - una distribución de estadísticos bootstrap.
 
 4. Calcular los límites del intervalo de confianza del XX% como la región que alberga el
-XX% de la distribución bootstrap.
+XX% central de la distribución bootstrap.
 
 ---
 
@@ -974,9 +974,9 @@ ggplot(data = abb, aes(ppg)) +
   geom_histogram(binwidth = 25,
                  color = "darkblue",
                  fill = "skyblue") +
-  labs(caption = paste0("Original sample: mean = ", mean0),
-       x = "Price per guest per night",
-       y = "Count") +
+  labs(caption = paste0("Muestra original: media = ", mean0),
+       x = "Precio por huésped por noche",
+       y = "Recuento") +
   scale_y_continuous(breaks = seq(0, 20, by = 5)) + 
   ylim(0, 20) +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
@@ -1006,9 +1006,9 @@ ggplot(data = boot_samp_1, aes(ppg)) +
   geom_histogram(binwidth = 25,
                  color = "darkblue",
                  fill = "skyblue") +
-  labs(caption = "Bootstrap sample 1",
-       x = "Price per guest per night",
-       y = "Count") +
+  labs(caption = "Muestra bootstrap 1",
+       x = "Precio por huésped por noche",
+       y = "Recuento") +
   scale_y_continuous(breaks = seq(0, 20, by = 5)) + 
   ylim(0, 20) +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
@@ -1032,9 +1032,9 @@ ggplot(data = boot_samp_1, aes(ppg)) +
   geom_histogram(binwidth = 25,
                  color = "darkblue",
                  fill = "skyblue") +
-  labs(caption =  paste0("Bootstrap sample 1: mean = ", mean1),
-       x = "Price per guest per night",
-       y = "Count") +
+  labs(caption =  paste0("Muestra bootstrap 1: media = ", mean1),
+       x = "Precio por huésped por noche",
+       y = "Recuento") +
   scale_y_continuous(breaks = seq(0, 20, by = 5)) + 
   ylim(0, 20) +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
@@ -1129,7 +1129,7 @@ for(i in 1:500){
 }
 ggplot(data = boot_dist, aes(boot_mean)) +
   geom_histogram(binwidth = 5, color = "darkred", fill = "pink") +
-  labs(x = "", y = "", title = "Bootstrap distribution of sample means") +
+  labs(x = "", y = "", title = "Distribución bootstrap de las medias muestrales") +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
   xlim(0, 250) +
   theme_minimal()
@@ -1137,6 +1137,8 @@ ggplot(data = boot_dist, aes(boot_mean)) +
 
 
 ---
+
+## Medias bootstrap frente a datos originales
 
 **Aquí comparamos la distribución bootstrap de las medias de la muestra con la distribución de los datos originales. ¿Qué observas?**
 
@@ -1151,7 +1153,7 @@ p1 <- ggplot(data = abb, aes(ppg)) +
   geom_histogram(binwidth = 25,
                  color = "darkblue",
                  fill = "skyblue") +
-  labs(x = "", y = "", title = "Original sample") +
+  labs(x = "", y = "", title = "Muestra original") +
   scale_y_continuous(breaks = seq(0, 20, by = 5)) + 
   ylim(0, 20) +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
@@ -1163,7 +1165,7 @@ p1 <- ggplot(data = abb, aes(ppg)) +
         axis.ticks.y=element_blank())
 p2 <- ggplot(data = boot_dist, aes(boot_mean)) +
   geom_histogram(binwidth = 5, color = "darkred", fill = "pink") +
-  labs(x = "", y = "", title = "Bootstrap distribution of sample means") +
+  labs(x = "", y = "", title = "Distribución bootstrap de las medias muestrales") +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
   xlim(0, 250) +
   theme_minimal() +
@@ -1188,8 +1190,8 @@ for(i in 1:500){
 }
 ggplot(data = boot_dist, aes(boot_mean)) +
   geom_histogram(binwidth = 5, color = "darkred", fill = "pink") +
-  labs(x = "", y = "", title = "Bootstrap distribution of sample means",
-       subtitle = "95% confidence interval bounds") +
+  labs(x = "", y = "", title = "Distribución bootstrap de las medias muestrales",
+       subtitle = "Límites del intervalo de confianza del 95%") +
   scale_x_continuous(breaks = seq(0, 250, by = 50)) + 
   xlim(0, 250) +
   geom_vline(xintercept = quantile(boot_dist$boot_mean, 0.025), 
@@ -1329,8 +1331,8 @@ boot_dist
 ```{r echo=FALSE}
 ggplot(data = boot_dist, mapping = aes(x = stat)) +
   geom_histogram(binwidth = 5) +
-  labs(title = "Distribución Bootstrap centrada alrededor de 75",
-       x = "Precio por cliente", y = "Número", caption = "Binwidth of 5") +
+  labs(title = paste0("Distribución bootstrap centrada alrededor de ", round(mean(boot_dist$stat))),
+       x = "Precio por cliente", y = "Número", caption = "Anchura de barra: 5") +
   theme_minimal()
 ```
 
@@ -1363,9 +1365,9 @@ Utilizando `geom_vline()` para marcar los límites del intervalo de confianza
 ggplot(data = boot_dist, mapping = aes(x = stat)) + #<<
   geom_histogram(binwidth = 5, alpha = .5) +
   geom_vline(xintercept = ci$lower_b, #<<
-             color = "steelblue", lty = 2, size = 1) + 
+             color = "steelblue", lty = 2, linewidth = 1) + 
   geom_vline(xintercept = ci$upper_b, #<<
-             color = "steelblue", lty = 2, size = 1) +
+             color = "steelblue", lty = 2, linewidth = 1) +
   labs(title = "Distribución Bootstrap de la media de precio por cliente",
        subtitle = "con IC de 95%",
        x = "Medias", y = "Num") +
@@ -1381,9 +1383,9 @@ ggplot(data = boot_dist, mapping = aes(x = stat)) + #<<
 ggplot(data = boot_dist, mapping = aes(x = stat)) + #<<
   geom_histogram(binwidth = 5, alpha = .5) +
   geom_vline(xintercept = ci$lower_b, #<<
-             color = "steelblue", lty = 2, size = 1) + 
+             color = "steelblue", lty = 2, linewidth = 1) + 
   geom_vline(xintercept = ci$upper_b, #<<
-             color = "steelblue", lty = 2, size = 1) +
+             color = "steelblue", lty = 2, linewidth = 1) +
   labs(title = "Distribución Bootstrap de la media de precio por cliente",
        subtitle = "con IC de 95%",
        x = "Medias", y = "Num") +
