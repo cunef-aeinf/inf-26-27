@@ -104,6 +104,7 @@ Cuando renderizas, R hace lo siguiente:
 * Guardará el archivo de salida en tu **directorio de trabajo**
 
 * **INSTALAR tinytex PARA PDF**!!!!
+    * `install.packages("tinytex")` y después `tinytex::install_tinytex()`
 
 ---
 ## Escribir contenido
@@ -128,8 +129,8 @@ Muy sencillo, tan solo unas pocas reglas
 `*Cursiva*`
 *Cursiva*
 
-`[link](www.rstudio.com)`
-[link](www.rstudio.com)   
+`[link](https://www.rstudio.com)`
+[link](https://www.rstudio.com)   
 
 ---
 ## Escribir contenido
@@ -165,4 +166,4 @@ knitr::include_graphics("img/4.png")
 
 ## Bibliografía
 
-Este tema está basado en  [Rmd Cheat Sheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
+Este tema está basado en  [Rmd Cheat Sheet](https://rstudio.github.io/cheatsheets/rmarkdown.pdf)
